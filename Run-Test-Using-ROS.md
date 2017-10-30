@@ -7,7 +7,8 @@ cd workspace/djh_ins/test_module
 catkin_make --source workspace/djh_ins/test_module/test
 source devel/setup.bash
 ```
-Note that the "workspace'' is a general directory workspace and not necessarily the catkin_ws commonly used for ROS packages.
+Note that the "workspace'' is any directory in which the djh_ins package is placed.
+
 ***
 ## Running ROS Package
 ```
