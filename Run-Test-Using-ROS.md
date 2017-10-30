@@ -13,3 +13,5 @@ Note that the "workspace'' is a general directory workspace and not necessarily 
 ```
 roslaunch djh_ins_test test_set.launch
 ```
+This simulation is meant to estimate the state of a rigid body after falling along the gravity vector for two seconds given an initial starting position at an origin, initial velocity of zero, and initial orientation of [0,0,0,1]. Integration is completed using fourth order Runge-Kutta. The IMU is assumed to have no errors. The output of this ROS node will be the estimated state after these two seconds of free fall.
+
